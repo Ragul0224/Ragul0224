@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Ragul S — Itachi-inspired animated developer banner</title>
+<desc id="desc">A dark crimson anime-inspired scene with a glowing red moon, drifting clouds, animated crows and ember particles.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050505"/><stop offset=".55" stop-color="#170507"/><stop offset="1" stop-color="#360009"/></linearGradient>
+  <radialGradient id="moon"><stop stop-color="#ffb0b0"/><stop offset=".55" stop-color="#e32636"/><stop offset="1" stop-color="#78000d"/></radialGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>
+    .cloud{animation:cloud 22s linear infinite}
+    .cloud2{animation:cloud 30s linear infinite reverse}
+    .ember{animation:rise 5s ease-in-out infinite}
+    .ember:nth-of-type(2n){animation-delay:-2s;animation-duration:7s}
+    .crow{animation:fly 12s ease-in-out infinite}
+    .crow2{animation:fly 16s ease-in-out infinite reverse;animation-delay:-5s}
+    .pulse{animation:pulse 4s ease-in-out infinite;transform-origin:930px 135px}
+    .title{animation:flicker 6s ease-in-out infinite}
+    @keyframes cloud{from{transform:translateX(-180px)}to{transform:translateX(180px)}}
+    @keyframes rise{0%{transform:translateY(35px);opacity:0}35%{opacity:1}100%{transform:translateY(-110px);opacity:0}}
+    @keyframes fly{0%,100%{transform:translate(0,0) scale(.8)}50%{transform:translate(80px,-24px) scale(1.05)}}
+    @keyframes pulse{0%,100%{opacity:.8;transform:scale(.96)}50%{opacity:1;transform:scale(1.05)}}
+    @keyframes flicker{0%,94%,98%,100%{opacity:1}95%,97%{opacity:.78}}
+  </style>
+</defs>
+<rect width="1200" height="360" fill="url(#bg)"/>
+<circle cx="930" cy="135" r="92" fill="#a90020" opacity=".25" filter="url(#glow)"/>
+<circle class="pulse" cx="930" cy="135" r="75" fill="url(#moon)" opacity=".95"/>
+<path d="M0 265 Q160 210 310 265 T620 255 T930 250 T1200 245 V360 H0Z" fill="#09090b"/>
+<g fill="#3d1720" opacity=".48">
+<path class="cloud" d="M-80 135q55-48 110 0q55-45 110 0q45 40-20 48H-40q-65-8-40-48z"/>
+<path class="cloud2" d="M650 210q55-48 110 0q55-45 110 0q45 40-20 48H690q-65-8-40-48z"/>
+</g>
+<g fill="#080808" class="crow">
+<path d="M720 105q-22-28-45-12q18-1 25 15q-24-12-43 3q27-4 38 18q8-18 25-24z"/>
+<path d="M770 145q-17-22-35-10q14 0 20 12q-18-9-34 3q21-3 30 14q7-14 19-19z"/>
+</g>
+<g fill="#080808" class="crow2">
+<path d="M1050 205q-22-28-45-12q18-1 25 15q-24-12-43 3q27-4 38 18q8-18 25-24z"/>
+<path d="M1100 115q-17-22-35-10q14 0 20 12q-18-9-34 3q21-3 30 14q7-14 19-19z"/>
+</g>
+<g fill="#ff4657">
+<circle class="ember" cx="170" cy="295" r="2.8"/><circle class="ember" cx="260" cy="310" r="2"/><circle class="ember" cx="440" cy="300" r="3"/><circle class="ember" cx="560" cy="320" r="2"/><circle class="ember" cx="680" cy="285" r="2.5"/><circle class="ember" cx="850" cy="315" r="2"/><circle class="ember" cx="1040" cy="300" r="3"/>
+</g>
+<path d="M58 70h54M58 70v54M1142 70h-54M1142 70v54" stroke="#b3132b" stroke-width="2" opacity=".8"/>
+<text x="600" y="142" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="52" font-weight="800" letter-spacing="7" fill="#fff" class="title">RAGUL S</text>
+<text x="600" y="184" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="5" fill="#ff5b6c">THE SILENT SHADOW • DEVELOPER</text>
+<path d="M400 208H800" stroke="#9d1023" stroke-width="1.5"/>
+<text x="600" y="242" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="3" fill="#d5c3c6">FOCUS • DISCIPLINE • BUILD</text>
+</svg>
