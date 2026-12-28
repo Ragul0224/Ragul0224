@@ -1,16 +1,10 @@
-<!-- Itachi Uchiha-inspired dark crimson developer profile -->
+<!-- Itachi Uchiha-inspired animated black and crimson developer profile -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,45:650000,100:DC143C&height=190&section=header&text=Ragul%20S&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=The%20Silent%20Shadow%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=16&animation=twinkling" width="100%" alt="Ragul S Itachi-inspired black and crimson developer banner" />
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-banner.svg" width="100%" alt="Animated black and crimson Itachi-inspired developer banner" />
 
-<a href="https://github.com/Ragul0224">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&pause=1000&color=DC143C&center=true&vCenter=true&width=720&lines=Silence+is+the+strongest+weapon;Frontend+%7C+Python+%7C+Full+Stack+Developer;Turning+ideas+into+working+applications;Keep+learning.+Keep+building.+Never+give+up." alt="Animated developer tagline" />
-</a>
-
-### 🔴 Frontend Developer | Web Developer | Python Developer | Full Stack Developer
-
-**Quiet focus. Powerful code.** Building responsive web experiences and practical applications.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&pause=1100&color=E32636&center=true&vCenter=true&width=760&lines=Frontend+Developer+%7C+Python+Developer;Full+Stack+Developer+%7C+MCA+Graduate;Quiet+focus.+Powerful+code.;Turning+ideas+into+working+applications." alt="Animated developer role and tagline" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-8B0000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://my-portfolio-ragul.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ragul-s-57a9a4296)
@@ -19,9 +13,11 @@
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 🔴 About Me
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2800&pause=900&color=E32636&width=700&lines=Hello%2C+I'm+Ragul+S.;MCA+Graduate+%7C+Full+Stack+Web+Development+Intern;I+learn.+I+build.+I+debug.+I+improve." alt="Animated about me introduction" />
 
 I'm **Ragul S**, an MCA graduate from **Sathyabama Institute of Science and Technology, Chennai**. I enjoy building user-focused web applications and working across frontend interfaces, backend services, APIs, and relational databases.
 
@@ -29,6 +25,8 @@ I'm **Ragul S**, an MCA graduate from **Sathyabama Institute of Science and Tech
 - 🧑‍💻 Full Stack Web Development internship experience at Elevance Skills.
 - 🌑 Focused on learning, building, debugging, and improving practical applications.
 - 🎯 My mission: write clean code and keep improving every day.
+
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 🔥 Technical Arsenal
 
@@ -45,7 +43,11 @@ I'm **Ragul S**, an MCA graduate from **Sathyabama Institute of Science and Tech
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1000&color=E32636&center=true&vCenter=true&width=600&lines=Frontend+%E2%86%92+Backend+%E2%86%92+Database;Building+responsive+and+useful+web+apps" alt="Animated technology workflow" />
+
 </div>
+
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 🌑 Featured Projects
 
@@ -70,7 +72,11 @@ An academic project focused on handmade product showcasing and artisan collabora
 ### 📡 Fetal Motion Tracking & Intelligent Alerting
 An academic IoT project focused on fetal motion monitoring and alerting.
 
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
+
 ## 🩸 Experience
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1200&color=E32636&width=650&lines=Training+Arc%3A+Full+Stack+Web+Development;Learning+through+real+project+development" alt="Animated experience heading" />
 
 **Full Stack Web Development Intern — Elevance Skills**  
 *2026*
@@ -80,16 +86,22 @@ An academic IoT project focused on fetal motion monitoring and alerting.
 - Integrated relational databases and used Django ORM.
 - Used Git and GitHub for version control and project development.
 
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
+
 ## 🎓 Education
 
 - **MCA** — Sathyabama Institute of Science and Technology, Chennai
 - **BCA** — Agurchand Manmull Jain College, Chennai
+
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 📜 Certifications
 
 - Programming with Python 3.X
 - Python Django Certification
 - RDBMS PostgreSQL Training
+
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 📊 GitHub Statistics
 
@@ -100,9 +112,11 @@ An academic IoT project focused on fetal motion monitoring and alerting.
 
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ragul0224&theme=redical&hide_border=true&area=true" alt="GitHub contribution activity" />
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1000&color=E32636&center=true&vCenter=true&width=620&lines=Every+commit+is+progress.;Consistency+creates+mastery." alt="Animated GitHub activity tagline" />
+
 </div>
 
----
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
 
 <div align="center">
 
@@ -110,6 +124,6 @@ An academic IoT project focused on fetal motion monitoring and alerting.
 
 **Thanks for visiting my profile. — Ragul S**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,100:050505&height=100&section=footer" width="100%" alt="Black and crimson Itachi-inspired footer wave" />
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-banner.svg" width="100%" alt="Animated Itachi-inspired crimson footer banner" />
 
 </div>
