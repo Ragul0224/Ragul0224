@@ -1,36 +1,36 @@
-<!-- Naruto-inspired shinobi developer profile -->
+<!-- Itachi Uchiha-inspired dark crimson developer profile -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:EA580C,100:FACC15&height=190&section=header&text=Ragul%20S&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=The%20Shinobi%20Developer%20%7C%20Full%20Stack%20Journey&descAlignY=58&descSize=16&animation=twinkling" width="100%" alt="Ragul S Naruto-inspired developer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,45:650000,100:DC143C&height=190&section=header&text=Ragul%20S&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=The%20Silent%20Shadow%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=16&animation=twinkling" width="100%" alt="Ragul S Itachi-inspired black and crimson developer banner" />
 
 <a href="https://github.com/Ragul0224">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&pause=1000&color=FF8C00&center=true&vCenter=true&width=720&lines=Believe+it!+%F0%9F%8D%83;Frontend+%7C+Python+%7C+Full+Stack+Developer;Turning+ideas+into+working+applications;Keep+learning.+Keep+building.+Never+give+up." alt="Animated developer tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&pause=1000&color=DC143C&center=true&vCenter=true&width=720&lines=Silence+is+the+strongest+weapon;Frontend+%7C+Python+%7C+Full+Stack+Developer;Turning+ideas+into+working+applications;Keep+learning.+Keep+building.+Never+give+up." alt="Animated developer tagline" />
 </a>
 
-### 🍃 Frontend Developer | Web Developer | Python Developer | Full Stack Developer
+### 🔴 Frontend Developer | Web Developer | Python Developer | Full Stack Developer
 
-**Code is my ninja way.** Building responsive web experiences and practical applications.
+**Quiet focus. Powerful code.** Building responsive web experiences and practical applications.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF8C00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://my-portfolio-ragul.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-8B0000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://my-portfolio-ragul.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ragul-s-57a9a4296)
 [![GitHub](https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ragul0224)
-[![Email](https://img.shields.io/badge/Email-EA580C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ragul.sbca@gmail.com)
+[![Email](https://img.shields.io/badge/Email-8B0000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ragul.sbca@gmail.com)
 
 </div>
 
 ---
 
-## 🍥 About This Shinobi
+## 🔴 About Me
 
 I'm **Ragul S**, an MCA graduate from **Sathyabama Institute of Science and Technology, Chennai**. I enjoy building user-focused web applications and working across frontend interfaces, backend services, APIs, and relational databases.
 
-- 🍃 Interested in frontend, web, Python, and full-stack development.
+- 🔴 Interested in frontend, web, Python, and full-stack development.
 - 🧑‍💻 Full Stack Web Development internship experience at Elevance Skills.
-- 🌀 Focused on learning, building, debugging, and improving practical applications.
+- 🌑 Focused on learning, building, debugging, and improving practical applications.
 - 🎯 My mission: write clean code and keep improving every day.
 
-## ⚡ Ninja Skill Set
+## 🔥 Technical Arsenal
 
 <div align="center">
 
@@ -47,7 +47,7 @@ I'm **Ragul S**, an MCA graduate from **Sathyabama Institute of Science and Tech
 
 </div>
 
-## 🏯 Mission Log — Featured Projects
+## 🌑 Featured Projects
 
 ### 🎬 [BookMyShow — Movie Booking Platform](https://github.com/Ragul0224/Bookmyshow)
 A Django-based movie ticket booking project covering movie discovery, filtering, seat reservation, payment workflow, and booking confirmation.
@@ -70,7 +70,7 @@ An academic project focused on handmade product showcasing and artisan collabora
 ### 📡 Fetal Motion Tracking & Intelligent Alerting
 An academic IoT project focused on fetal motion monitoring and alerting.
 
-## 🧑‍💼 Experience — Training Arc
+## 🩸 Experience
 
 **Full Stack Web Development Intern — Elevance Skills**  
 *2026*
@@ -80,25 +80,25 @@ An academic IoT project focused on fetal motion monitoring and alerting.
 - Integrated relational databases and used Django ORM.
 - Used Git and GitHub for version control and project development.
 
-## 🎓 Academy — Education
+## 🎓 Education
 
 - **MCA** — Sathyabama Institute of Science and Technology, Chennai
 - **BCA** — Agurchand Manmull Jain College, Chennai
 
-## 📜 Certifications — Completed Missions
+## 📜 Certifications
 
 - Programming with Python 3.X
 - Python Django Certification
 - RDBMS PostgreSQL Training
 
-## 📊 Shinobi Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ragul0224&show_icons=true&theme=tokyonight&hide_border=true&title_color=FF8C00&icon_color=FACC15" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ragul0224&layout=compact&theme=tokyonight&hide_border=true&title_color=FF8C00" alt="Most used languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ragul0224&show_icons=true&theme=dark&hide_border=true&title_color=DC143C&icon_color=DC143C" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ragul0224&layout=compact&theme=dark&hide_border=true&title_color=DC143C" alt="Most used languages" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ragul0224&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ragul0224&theme=redical&hide_border=true&area=true" alt="GitHub contribution activity" />
 
 </div>
 
@@ -106,10 +106,10 @@ An academic IoT project focused on fetal motion monitoring and alerting.
 
 <div align="center">
 
-### 🍃 Believe in your code. Train like a shinobi. Keep moving forward.
+### 🔴 Master your craft. Stay disciplined. Let your work speak.
 
-**Thanks for visiting my Hidden Leaf — Developer Village!**
+**Thanks for visiting my profile. — Ragul S**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EA580C,100:111827&height=100&section=footer" width="100%" alt="Orange and dark footer wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,100:050505&height=100&section=footer" width="100%" alt="Black and crimson Itachi-inspired footer wave" />
 
 </div>
