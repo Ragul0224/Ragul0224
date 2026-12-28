@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="44" viewBox="0 0 1000 44" role="img" aria-label="Animated crimson sharingan-inspired divider">
+<defs><linearGradient id="line"><stop stop-color="#350008"/><stop offset=".5" stop-color="#ed1b36"/><stop offset="1" stop-color="#350008"/></linearGradient>
+<style>
+.line{stroke-dasharray:14 10;animation:dash 12s linear infinite}
+.eye{transform-origin:500px 22px;animation:spin 14s linear infinite}
+.glow{animation:glow 3s ease-in-out infinite}
+@keyframes dash{to{stroke-dashoffset:-240}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes glow{0%,100%{opacity:.45}50%{opacity:1}}
+</style></defs>
+<path class="line" d="M0 22H1000" stroke="url(#line)" stroke-width="2" fill="none"/>
+<g class="eye" fill="none" stroke="#e32636" stroke-width="1.8">
+<circle cx="500" cy="22" r="15"/><circle cx="500" cy="22" r="4" fill="#e32636"/>
+<path d="M500 7q-10 1-10 10q9 1 10 5q1-4 10-5q0-9-10-10z" fill="#e32636" stroke="none"/>
+<path d="M500 37q10-1 10-10q-9-1-10-5q-1 4-10 5q0 9 10 10z" fill="#e32636" stroke="none"/>
+</g>
+<circle class="glow" cx="500" cy="22" r="20" fill="none" stroke="#8b0000" stroke-width="1"/>
+</svg>
