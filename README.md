@@ -4,6 +4,8 @@
 
 <img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-banner.svg" width="100%" alt="Animated black and crimson Itachi-inspired developer banner" />
 
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-mission-board.svg" width="100%" alt="Animated Itachi-inspired developer mission board" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&pause=1100&color=E32636&center=true&vCenter=true&width=760&lines=Frontend+Developer+%7C+Python+Developer;Full+Stack+Developer+%7C+MCA+Graduate;Quiet+focus.+Powerful+code.;Turning+ideas+into+working+applications." alt="Animated developer role and tagline" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-8B0000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://my-portfolio-ragul.netlify.app)
@@ -13,9 +15,11 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-energy-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 🔴 About Me
+
+> *A shinobi of code: observe deeply, build precisely, and let the results speak.*
 
 <img src="https://komarev.com/ghpvc/?username=Ragul0224&label=PROFILE+VISITORS&color=8b0000&style=flat-square" alt="Profile visitor counter" />
 
@@ -29,9 +33,11 @@ I'm **Ragul S**, an MCA graduate from **Sathyabama Institute of Science and Tech
 - 🌑 Focused on learning, building, debugging, and improving practical applications.
 - 🎯 My mission: write clean code and keep improving every day.
 
-<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-energy-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 🔥 Technical Arsenal
+
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-mission-board.svg" width="100%" alt="Animated developer mission board" />
 
 <div align="center">
 
@@ -59,7 +65,7 @@ I'm **Ragul S**, an MCA graduate from **Sathyabama Institute of Science and Tech
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-energy-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 🌑 Featured Projects
 
@@ -118,7 +124,7 @@ I'm **Ragul S**, an MCA graduate from **Sathyabama Institute of Science and Tech
 
 A personal portfolio project presenting profile information, skills, projects, and a contact workflow.
 
-<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-energy-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 🩸 Experience
 
@@ -135,14 +141,14 @@ A personal portfolio project presenting profile information, skills, projects, a
 - Integrated relational databases and used Django ORM.
 - Used Git and GitHub for version control and project development.
 
-<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-energy-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 🎓 Education
 
 - **MCA** — Sathyabama Institute of Science and Technology, Chennai
 - **BCA** — Agurchand Manmull Jain College, Chennai
 
-<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-energy-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 📜 Certifications
 
@@ -157,9 +163,11 @@ A personal portfolio project presenting profile information, skills, projects, a
 - Python Django Certification
 - RDBMS PostgreSQL Training
 
-<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-energy-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 📊 GitHub Statistics
+
+*Every contribution is a step forward. Keep the discipline; keep the momentum.*
 
 <div align="center">
 
@@ -179,13 +187,15 @@ A personal portfolio project presenting profile information, skills, projects, a
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-energy-divider.svg" width="100%" alt="Animated crimson divider" />
 
 <div align="center">
 
 ### 🔴 Master your craft. Stay disciplined. Let your work speak.
 
 **Thanks for visiting my profile. — Ragul S**
+
+*The path of mastery is built one commit at a time.*
 
 <img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-banner.svg" width="100%" alt="Animated Itachi-inspired crimson footer banner" />
 
