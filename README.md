@@ -17,6 +17,9 @@
 
 ## 🔴 About Me
 
+<img src="https://komarev.com/ghpvc/?username=Ragul0224&label=PROFILE+VISITORS&color=8b0000&style=flat-square" alt="Profile visitor counter" />
+
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2800&pause=900&color=E32636&width=700&lines=Hello%2C+I'm+Ragul+S.;MCA+Graduate+%7C+Full+Stack+Web+Development+Intern;I+learn.+I+build.+I+debug.+I+improve." alt="Animated about me introduction" />
 
 I'm **Ragul S**, an MCA graduate from **Sathyabama Institute of Science and Technology, Chennai**. I enjoy building user-focused web applications and working across frontend interfaces, backend services, APIs, and relational databases.
@@ -29,6 +32,15 @@ I'm **Ragul S**, an MCA graduate from **Sathyabama Institute of Science and Tech
 <img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 🔥 Technical Arsenal
+
+<div align="center">
+
+| Frontend | Backend | Database & Tools |
+|:---:|:---:|:---:|
+| HTML5 · CSS3 · JavaScript · React | Python · Django · REST APIs | PostgreSQL · SQL · Git · GitHub |
+
+</div>
+
 
 <div align="center">
 
@@ -52,16 +64,25 @@ I'm **Ragul S**, an MCA graduate from **Sathyabama Institute of Science and Tech
 ## 🌑 Featured Projects
 
 ### 🎬 [BookMyShow — Movie Booking Platform](https://github.com/Ragul0224/Bookmyshow)
+
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/project-booking.svg" width="100%" alt="Animated movie booking project artwork" />
+
 A Django-based movie ticket booking project covering movie discovery, filtering, seat reservation, payment workflow, and booking confirmation.
 
 **Tech:** Python · Django · HTML · CSS · JavaScript
 
 ### 🌍 [WanderWise — Travel Planner](https://github.com/Ragul0224/Wander-wise-using-python-django)
+
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/project-wanderwise.svg" width="100%" alt="Animated WanderWise travel project artwork" />
+
 A travel planning project for organizing destinations and trip details.
 
 **Tech:** Python · Django · PostgreSQL · JavaScript
 
 ### 💻 [My Portfolio](https://github.com/Ragul0224/My-portfolio)
+
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/project-portfolio.svg" width="100%" alt="Animated portfolio project artwork" />
+
 A personal portfolio project built with Django, featuring project information and a contact workflow.
 
 **Tech:** Python · Django · SQLite · HTML · CSS · JavaScript
@@ -75,6 +96,9 @@ An academic IoT project focused on fetal motion monitoring and alerting.
 <img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 🩸 Experience
+
+<img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-timeline.svg" width="100%" alt="Animated education and internship timeline" />
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1200&color=E32636&width=650&lines=Training+Arc%3A+Full+Stack+Web+Development;Learning+through+real+project+development" alt="Animated experience heading" />
 
@@ -97,6 +121,13 @@ An academic IoT project focused on fetal motion monitoring and alerting.
 
 ## 📜 Certifications
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1500&color=E32636&center=true&vCenter=true&width=600&lines=Knowledge+is+earned+one+mission+at+a+time.;Always+learning.+Always+leveling+up." alt="Animated learning motto" />
+
+</div>
+
+
 - Programming with Python 3.X
 - Python Django Certification
 - RDBMS PostgreSQL Training
@@ -104,6 +135,13 @@ An academic IoT project focused on fetal motion monitoring and alerting.
 <img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
 
 ## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ragul0224&theme=dark&hide_border=true&ring=DC143C&fire=DC143C&currStreakLabel=DC143C" width="95%" alt="GitHub contribution streak" />
+
+</div>
+
 
 <div align="center">
 
