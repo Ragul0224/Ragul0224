@@ -63,35 +63,60 @@ I'm **Ragul S**, an MCA graduate from **Sathyabama Institute of Science and Tech
 
 ## 🌑 Featured Projects
 
-### 🎬 [BookMyShow — Movie Booking Platform](https://github.com/Ragul0224/Bookmyshow)
+### 🎬 [BookMyShow — Real-Time Movie Booking Platform](https://github.com/Ragul0224/Bookmyshow)
 
 <img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/project-booking.svg" width="100%" alt="Animated movie booking project artwork" />
 
-A Django-based movie ticket booking project covering movie discovery, filtering, seat reservation, payment workflow, and booking confirmation.
+**Tech:** Python · Django · REST API
 
-**Tech:** Python · Django · HTML · CSS · JavaScript
+- Developed movie browsing, theatre selection, filtering, and booking workflows.
+- Implemented server-side genre and language filtering, pagination, and optimized database queries.
+- Developed REST APIs for movies, theatres, users, and bookings, with automated ticket email confirmation.
 
-### 🌍 [WanderWise — Travel Planner](https://github.com/Ragul0224/Wander-wise-using-python-django)
+### 🏫 College ERP Management System
+
+**Tech:** Python · Django · MySQL
+
+- Developed a full-stack ERP system to manage students, faculty, courses, attendance, and academic records.
+- Implemented role-based authentication, dashboards, CRUD operations, and database management using Django ORM.
+
+### 📡 Real-Time Fetal Motion Tracking and Intelligent Alerting System
+
+**Tech:** IoT · Sensors · Cloud
+
+- Developed an IoT-based monitoring system using multiple sensors for real-time data collection and wireless cloud transmission.
+- Implemented intelligent alert mechanisms and hardware-software integration for continuous monitoring.
+
+### 🧵 Android-Cloud Ecosystem for Handcrafted Product Showcase — EmpowerHer
+
+**Tech:** Python · Django · Java · Android
+
+- Developed an Android application integrated with Django REST APIs to showcase and manage handcrafted products.
+- Implemented OTP-based authentication, product management, and cloud database integration.
+
+### 🌍 [WanderWise — AI-Based Travel Planner](https://github.com/Ragul0224/Wander-wise-using-python-django)
 
 <img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/project-wanderwise.svg" width="100%" alt="Animated WanderWise travel project artwork" />
 
-A travel planning project for organizing destinations and trip details.
+**Tech:** Python · Django · HTML5 · CSS3
 
-**Tech:** Python · Django · PostgreSQL · JavaScript
+- Developed a Django-based travel planning application with itinerary recommendations and destination management.
+- Designed backend models and responsive interfaces using HTML5 and CSS3.
+
+### 🩸 Blood Bank Management System
+
+**Tech:** PHP · MySQL
+
+- Developed a web-based system for donor management, blood inventory, and administrative tracking.
+- Implemented data validation, reporting features, and database operations.
 
 ### 💻 [My Portfolio](https://github.com/Ragul0224/My-portfolio)
 
 <img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/project-portfolio.svg" width="100%" alt="Animated portfolio project artwork" />
 
-A personal portfolio project built with Django, featuring project information and a contact workflow.
-
 **Tech:** Python · Django · SQLite · HTML · CSS · JavaScript
 
-### 🧵 EmpowerHer — Handmade Product Showcase
-An academic project focused on handmade product showcasing and artisan collaboration.
-
-### 📡 Fetal Motion Tracking & Intelligent Alerting
-An academic IoT project focused on fetal motion monitoring and alerting.
+A personal portfolio project presenting profile information, skills, projects, and a contact workflow.
 
 <img src="https://raw.githubusercontent.com/Ragul0224/Ragul0224/main/assets/itachi-animated-divider.svg" width="100%" alt="Animated crimson divider" />
 
